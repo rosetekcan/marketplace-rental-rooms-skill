@@ -1,6 +1,6 @@
 # Facebook Marketplace rental rooms skill pack
 
-Thirteen approval-first, fair-housing-compliant AI skills for advertising rental rooms on Facebook Marketplace and handling tenant enquiries, tours, Monday entry, and team assignment. All operations are in English.
+Twenty approval-first, fair-housing-compliant AI skills for advertising rental rooms on Facebook Marketplace and handling tenant enquiries, tours, Monday entry, and team assignment. All operations are in English.
 
 ## Install in 30 seconds
 
@@ -15,7 +15,7 @@ Or copy the folders under `skills/` into your assistant's custom skills folder (
 
 On first run the agent asks the setup questions itself — rooms and rents, private minimum rent, deposit and lease term, utilities/furnishing, move-in date, tour windows, Monday board and team assignment, application criteria, house rules — and records the answers in a local `rental-profile.md`. That file is git-ignored on purpose: never commit it.
 
-## The 13 skills
+## The 20 skills
 
 | Skill | What it does |
 | --- | --- |
@@ -32,6 +32,14 @@ On first run the agent asks the setup questions itself — rooms and rents, priv
 | `applicant_screening` | Fair screening on stated lawful criteria, application checklist |
 | `vacancy_scanner` | Which rooms to list first, packaging rooms with parking/storage |
 | `letting_tracker` | Enquiries, tours, applications, lettings, days-to-let and rent achieved |
+
+| `lead_scoring_optimization` | Scores and prioritises enquiries on rental criteria only, hot leads first |
+| `response_time_tracker` | Measures first-response time and flags enquiries waiting too long |
+| `no_show_reduction` | Tour confirmations, reminders, waitlist backfill, no-show reporting |
+| `listing_ab_testing` | Sequential title/photo tests measured by serious enquiries and tours |
+| `occupancy_forecasting` | Vacancy, days-to-let, and next-month occupancy forecast |
+| `team_workload_balancing` | Fair tour distribution by building, availability, and current load |
+| `fraud_detection` | Fake applicants, payment scams, and copycat listings |
 
 Plus `facebook-marketplace-rental-rooms`, the combined skill that ties the pack together, example templates in `examples/`, and a small rent-maths helper in `tools/rent_math.py` (vacancy loss, discount size, net effective rent).
 
