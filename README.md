@@ -1,6 +1,6 @@
 # Facebook Marketplace rental rooms skill pack
 
-Twenty approval-first, fair-housing-compliant AI skills for advertising rental rooms on Facebook Marketplace and handling tenant enquiries, tours, Monday entry, and team assignment. All operations are in English.
+Twenty-one approval-first, fair-housing-compliant AI skills for advertising rental rooms on Facebook Marketplace and handling tenant enquiries, tours, Monday entry, and team assignment. All operations are in English.
 
 ## Install in 30 seconds
 
@@ -15,7 +15,7 @@ Or copy the folders under `skills/` into your assistant's custom skills folder (
 
 On first run the agent asks the setup questions itself — rooms and rents, private minimum rent, deposit and lease term, utilities/furnishing, move-in date, tour windows, Monday board and team assignment, application criteria, house rules — and records the answers in a local `rental-profile.md`. That file is git-ignored on purpose: never commit it.
 
-## The 20 skills
+## The 21 skills
 
 | Skill | What it does |
 | --- | --- |
@@ -40,6 +40,8 @@ On first run the agent asks the setup questions itself — rooms and rents, priv
 | `occupancy_forecasting` | Vacancy, days-to-let, and next-month occupancy forecast |
 | `team_workload_balancing` | Fair tour distribution by building, availability, and current load |
 | `fraud_detection` | Fake applicants, payment scams, and copycat listings |
+
+| `boost_listing` | Marketplace boost and Meta Housing ads: approved budget only, targeting limits, cost per tour/application |
 
 Plus `facebook-marketplace-rental-rooms`, the combined skill that ties the pack together, example templates in `examples/`, and a small rent-maths helper in `tools/rent_math.py` (vacancy loss, discount size, net effective rent).
 
