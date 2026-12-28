@@ -83,3 +83,12 @@ Keep a simple record in `letting-log.md` beside this skill: room, enquiries, vie
 - Viewing time inside the landlord's windows, shower named?
 
 If any answer is no, fix it or ask the landlord first.
+
+### Reading and interpreting past messages
+Before drafting any reply, read the full conversation history with that person, not only the latest message, and interpret it in context:
+- Summarise what was already discussed: room, rent and any offers/counters, move-in date, lease length, occupants, tour booked/shown/cancelled, questions already answered, and anything promised by either side.
+- Judge where the lead stands: new, interested, negotiating, tour-ready, waiting, cold, or closed — and say why, citing the messages.
+- Never repeat a question already answered in the thread, never contradict an earlier approved message, and never re-offer terms that were already refused without flagging the change.
+- Notice signals: response speed, specific questions (strong interest) vs one-word replies, budget or date changes, and long silences that make a follow-up due.
+- Carry the history into Monday comments and the letting tracker so the assigned team member sees the full picture without re-reading the chat.
+- Treat old messages as history, not current fact: if rent, availability, or dates have changed since, say so plainly in the draft instead of assuming the old terms still hold.
