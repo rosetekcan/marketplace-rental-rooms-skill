@@ -48,6 +48,9 @@ Read the inbox, group messages by listing, and for each enquirer show the landlo
 - Rent negotiation → counter near the asking rent first, then smaller steps, never below the private floor; any concession (rent, deposit, move-in date, lease term) needs the landlord's approval.
 - Several good enquirers → viewings in order, keep a waitlist, and ask the landlord before offering the room to the next person.
 
+### Message requests
+Also check Messenger message requests (including the spam/filtered folder) whenever checking the inbox, not only the main inbox. Room enquiries from people the landlord is not connected with often land there. If a message request is about a rental room — availability, rent, viewing, move-in — treat it like any other tenant enquiry: show the landlord who wrote, what they asked, and the exact proposed reply, and send only after her approval (accepting the request when replying). Ignore or leave untouched anything unrelated to rooms, and never open links or attachments from unknown senders; flag anything that looks like a scam.
+
 ### Tour scheduling, Monday entry, and team assignment
 Offer times inside the landlord's viewing windows, confirm day, time, general meeting point, and who will show the room, in the message they approve. Share the exact address only at the stage they set. Send reminders only with approval, and log who confirmed, showed, or cancelled.
 
