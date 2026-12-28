@@ -1,0 +1,5 @@
+name: "room_cross_poster"
+title: "Room cross-poster"
+description: "Use when the user wants help with this part of renting rooms on Facebook Marketplace. Prepare matching room-listing drafts for other platforms from an approved Marketplace listing. Always approval-first and fair-housing compliant."
+category: "Work and knowledge"
+include_in_prompt: true
