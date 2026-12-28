@@ -1,0 +1,5 @@
+name: "rent_negotiator"
+title: "Rent negotiator"
+description: "Use when the user wants help with this part of renting rooms on Facebook Marketplace. Handle tenant enquiries and rent negotiation step by step, never below the private floor, every reply approved. Always approval-first and fair-housing compliant."
+category: "Work and knowledge"
+include_in_prompt: true
