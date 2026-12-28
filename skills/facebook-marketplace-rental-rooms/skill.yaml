@@ -1,0 +1,5 @@
+name: "facebook_marketplace_rental_rooms"
+title: "Facebook Marketplace rental rooms assistant"
+description: "Use when the user wants help advertising rental rooms on Facebook Marketplace: writing or improving room listings from photos, checking rents against comparable rooms, drafting tenant replies and rent negotiation, booking tours, entering them in Monday and assigning the relevant team member, renewing listings, cross-posting drafts, or tracking enquiries and lettings — always with her approval before anything is sent or published, and always fair-housing compliant."
+category: "Work and knowledge"
+include_in_prompt: true
