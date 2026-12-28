@@ -1,0 +1,5 @@
+name: "team_workload_balancing"
+title: "Team workload balancing"
+description: "Use when the user wants help with this part of renting rooms on Facebook Marketplace. Distribute tours across the team fairly by availability, building, and current load. Always approval-first and fair-housing compliant."
+category: "Work and knowledge"
+include_in_prompt: true
