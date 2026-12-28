@@ -1,0 +1,5 @@
+name: "rent_price_checker"
+title: "Rent price checker"
+description: "Use when the user wants help with this part of renting rooms on Facebook Marketplace. Check a room's rent against comparable rooms nearby and recommend an asking rent and private floor. Always approval-first and fair-housing compliant."
+category: "Work and knowledge"
+include_in_prompt: true
